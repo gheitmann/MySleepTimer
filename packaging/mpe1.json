@@ -1,0 +1,32 @@
+{
+  "name": "MySleepTimer",
+  "id": "05afd608-7fb0-4738-85b3-250bb8e521a6",
+  "version": [
+    2,
+    0,
+    4,
+    0
+  ],
+  "author": "Team MediaPortal, Anthrax (thx Chefkoch and pOpY)",
+  "homepage": "http://www.team-mediaportal.com/extensions/home-automation/mysleeptimer",
+  "forum_page": "http://forum.team-mediaportal.com/threads/mysleeptimer.47353/",
+  "description": "If you want to set a sleeptime by simply pressing a remote button, this plugin is what you are searching for. It is possible to define the steps which are used to set the sleeptime and detects the remaining playback time if a media is played while you pressed the sleeptimer button. If you are using IRSS, there will be NO need to configure the remote button mapping within MP, since IRSS detects the sleeptimer plugin and always sends the yellow button if the plugin is found,",
+  "release_date": "2026-12-25T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/MySleepTimer.dll",
+      "dest": "%Plugins%\\Windows\\MySleepTimer.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/Stateless.dll",
+      "dest": "%Plugins%\\Windows\\Stateless.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/de.xml",
+      "dest": "%Language%\\MySleepTimer\\de.xml",
+      "update": "AlwaysOverwrite"
+    }
+  ]
+}
